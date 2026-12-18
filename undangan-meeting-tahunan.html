@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan Meeting Tahunan Fa Yi Tian En Qun Ying</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Noto+Serif+SC:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--marun:#5E1914;--marun2:#6B1D1D;--stempel:#9c2b1f;--krem:#FAF6F0;--emas:#C59B27;--emas2:#D4AF37;--teks:#3a2a22;
+--serif:'Cormorant Garamond','Noto Serif SC',serif;--sans:'Plus Jakarta Sans',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--krem);color:var(--teks);line-height:1.75;overflow-x:hidden}
+/* tekstur kertas halus */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.08;mix-blend-mode:multiply;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.zh{font-family:'Noto Serif SC',serif}
+section{padding:84px 24px}
+.wrap{max-width:720px;margin:auto}
+h2{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--marun);font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.05;margin-bottom:22px}
+
+/* ===== HERO ===== */
+#hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;padding:0 28px 84px;
+background:linear-gradient(170deg,rgba(60,10,8,.55),rgba(60,10,8,.93) 75%),
+/* GANTI: link foto latar vihara */
+url('hero.jpg') center/cover,var(--marun)}
+#hero::before{content:"";position:absolute;inset:14px;border:1px solid rgba(212,175,55,.45);pointer-events:none}
+.vert{position:absolute;top:56px;right:38px;writing-mode:vertical-rl;color:var(--emas2);font-size:1.5rem;letter-spacing:.5em;font-weight:500}
+.seal{position:absolute;top:60px;left:40px;width:46px;height:46px;background:var(--stempel);color:#f6e7c8;display:grid;place-items:center;font-size:1.5rem;font-weight:700;transform:rotate(-6deg);border-radius:3px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.18)}
+.isi{max-width:560px}
+.isi>*{animation:naik 1s both}
+.isi>:nth-child(2){animation-delay:.15s}.isi>:nth-child(3){animation-delay:.3s}.isi>:nth-child(4){animation-delay:.45s}.isi>:nth-child(5){animation-delay:.6s}
+@keyframes naik{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.kecil{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:#f0dcae}
+#hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(3.6rem,18vw,6.6rem);line-height:.92;color:var(--emas2);margin:10px 0 14px;letter-spacing:-.01em}
+.nm{font-family:var(--serif);font-size:1.5rem;font-style:italic}
+.tgl{margin:18px 0 30px;font-size:.95rem;color:#e9d9bb;border-left:2px solid var(--emas2);padding-left:12px}
+.btn{display:inline-block;border:0;border-radius:40px;background:var(--emas);color:var(--marun);font:600 .95rem var(--sans);padding:14px 30px;cursor:pointer;text-decoration:none;transition:.25s}
+.btn:hover{background:var(--emas2);transform:translateY(-2px)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--emas2);outline-offset:3px}
+.tl{background:none;border:0;border-bottom:1px solid currentColor;color:inherit;font:500 .95rem var(--sans);padding:2px 0;cursor:pointer;text-decoration:none}
+
+/* ===== SALAM ===== */
+#salam p.isi-salam{font-family:var(--serif);font-size:clamp(1.35rem,4.6vw,1.65rem);line-height:1.55;color:#4a342a}
+.syukur{margin-top:38px;display:flex;align-items:center;gap:14px}
+.syukur .zh{font-size:1.6rem;font-weight:700;color:var(--stempel);letter-spacing:.12em}
+.syukur em{font-family:var(--serif);font-size:1.15rem;color:var(--emas);border-left:1px solid var(--emas);padding-left:14px}
+
+/* ===== DETAIL ===== */
+#detail{background:radial-gradient(circle at 85% 0,#7a2a22 0,var(--marun) 55%);color:var(--krem)}
+#detail h2{color:var(--emas2)}
+.intro{font-family:var(--serif);font-size:1.3rem;color:#ecd9ae;margin-bottom:34px}
+.hari{display:grid;grid-template-columns:78px 1fr;gap:18px;padding:26px 0;border-top:1px dashed rgba(212,175,55,.5)}
+.tg{font-family:var(--serif);font-size:4.4rem;font-weight:700;line-height:.85;color:var(--emas2)}
+.tg small{display:block;font:italic 500 1.05rem var(--serif);color:#ecd9ae;margin-top:8px}
+.acara{margin-bottom:16px}
+.acara:last-child{margin-bottom:0}
+.jam{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--emas2);line-height:1.1}
+.acara p{font-size:.98rem}
+.makan{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:#ecd9ae;margin-top:4px}
+.tempat{margin-top:6px;padding:28px 0 0;border-top:1px dashed rgba(212,175,55,.5)}
+.tempat h3{font-family:var(--serif);font-size:2rem;color:var(--emas2);line-height:1.1;margin-bottom:6px}
+.aksi{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:22px}
+#detail .tl{color:var(--emas2)}
+
+/* ===== GALERI ===== */
+#galeri{padding-left:14px;padding-right:14px}
+#galeri .wrap{max-width:1000px}
+#galeri h2,#galeri .intro{padding:0 10px}
+#galeri .intro{color:#6a5546}
+.gal{columns:2;column-gap:14px;padding:10px}
+.gal figure{break-inside:avoid;margin-bottom:16px;padding:6px 6px 22px;background:#fff;box-shadow:0 6px 18px rgba(94,25,20,.18);cursor:zoom-in;transform:rotate(var(--r));transition:transform .35s}
+.gal figure:hover{transform:rotate(0) scale(1.03);z-index:2;position:relative}
+.gal img{width:100%;display:block;background:#e8dcc4}
+@media(min-width:700px){.gal{columns:3}}
+@media(min-width:1000px){.gal{columns:4}}
+#lb{position:fixed;inset:0;background:rgba(30,5,4,.95);display:none;flex-direction:column;align-items:center;justify-content:center;z-index:100;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:78vh;border:6px solid #fff}
+#lb p{color:#f3e6c6;font-family:var(--serif);font-style:italic;font-size:1.3rem;margin-top:14px;text-align:center}
+#lb button{position:absolute;background:none;border:0;color:var(--emas2);font-size:2.4rem;cursor:pointer;padding:12px}
+#lb .x{top:6px;right:10px}#lb .p{left:4px;top:50%}#lb .n{right:4px;top:50%}
+
+/* ===== RSVP ===== */
+#rsvp{background:#f2e8d6}
+form{display:grid;gap:22px;margin-top:6px}
+label{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--marun);display:block}
+input,select,textarea{width:100%;padding:8px 2px;border:0;border-bottom:1.5px solid var(--emas);background:transparent;font:500 1rem var(--sans);color:var(--teks);border-radius:0}
+textarea{resize:vertical}
+form .btn{justify-self:start;background:var(--marun);color:var(--emas2)}
+form .btn:hover{background:var(--marun2)}
+.ucapan{margin-top:52px}
+.ucapan h3{font-family:var(--serif);font-style:italic;font-size:1.8rem;color:var(--marun);margin-bottom:10px}
+.ucap{padding:16px 0 16px 18px;border-left:2px solid var(--emas);margin-bottom:6px}
+.ucap p{font-family:var(--serif);font-size:1.25rem;line-height:1.4;margin-top:4px}
+.ucap strong{color:var(--marun)}
+.ucap small{color:#8a6d1e}
+.status{font-size:.75rem;color:var(--stempel);margin-left:8px;font-weight:600}
+
+/* ===== FOOTER ===== */
+footer{background:var(--marun);color:var(--krem);padding:84px 24px 110px}
+footer h2{color:var(--emas2)}
+.amplop{margin-top:30px;max-width:340px;background:linear-gradient(160deg,#a02a1e,#7c1e16);border:1px solid var(--emas2);border-radius:6px 6px 18px 18px;padding:54px 24px 26px;position:relative;text-align:center;transform:rotate(-1.2deg);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.amplop::before{content:"";position:absolute;left:0;right:0;top:0;height:42px;border-bottom:1px solid rgba(212,175,55,.6);border-radius:6px 6px 50% 50%/6px 6px 100% 100%}
+.koin{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--emas2);color:var(--marun);display:grid;place-items:center;font-size:1.35rem;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.gdw{font-size:1.15rem;color:var(--emas2);font-weight:700;letter-spacing:.1em}
+.rek{font-family:var(--serif);font-size:2.2rem;font-weight:700;letter-spacing:.08em;color:#fff;margin:6px 0 2px}
+.amplop .tl{margin-top:16px;color:var(--emas2)}
+
+#musik{position:fixed;right:16px;bottom:16px;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--emas2);background:var(--marun);color:var(--emas2);font-size:1.2rem;cursor:pointer;z-index:90;display:none}
+#toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--emas);color:var(--marun);padding:10px 20px;border-radius:30px;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:120}
+#toast.on{opacity:1}
+
+/* muncul perlahan saat di-scroll */
+.fade{opacity:0;transform:translateY(12px);transition:opacity 1s,transform 1s}
+.fade.show{opacity:1;transform:none}
+@media(min-width:760px){#hero{padding:0 8vw 90px}.vert{right:6vw}.seal{left:6vw}}
+@media(prefers-reduced-motion:reduce){.fade,.isi>*{opacity:1;transform:none;transition:none;animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<header id="hero">
+  <div class="vert zh" aria-hidden="true">道務年總會議</div>
+  <div class="isi">
+    <p class="kecil">Undangan untuk Para Budiman</p>
+    <!-- GANTI: judul acara -->
+    <h1>Meeting<br>Tahunan</h1>
+    <p class="nm">Fa Yi Tian En Qun Ying Indonesia</p>
+    <!-- GANTI: tanggal acara -->
+    <p class="tgl">Sabtu &amp; Minggu, 9–10 Januari 2027<br>Vihara Yuan Cheng, PIK</p>
+    <button class="btn" id="buka">Buka Undangan</button>
+  </div>
+</header>
+
+<!-- ============ SALAM PEMBUKA ============ -->
+<section id="salam"><div class="wrap">
+  <h2 class="fade">Salam hangat,</h2>
+  <!-- GANTI: teks salam pembuka bila perlu -->
+  <p class="isi-salam fade">Tidak terasa satu tahun pembinaan telah kita lalui bersama. Untuk menjaga keselarasan langkah dan mempererat tali persaudaraan di dalam Wadah Ketuhanan, kami mengundang Para Budiman untuk hadir dalam Meeting Tahunan. Marilah kita berkumpul dengan hati yang jernih untuk merumuskan langkah terbaik dalam menggerakan Wadah Ketuhanan.</p>
+  <div class="syukur fade"><span class="zh">感謝天恩師德</span><em>Gan Xie Tian En Shi De</em></div>
+</div></section>
+
+<!-- ============ DETAIL ACARA ============ -->
+<section id="detail"><div class="wrap">
+  <h2 class="fade">Kapan &amp; di mana</h2>
+  <p class="intro fade">Mohon catat dua hari ini. Kami menunggu kehadiran Para Budiman</p>
+
+  <!-- GANTI: jadwal acara -->
+  <div class="hari fade">
+    <div class="tg">09<small>Sabtu</small></div>
+    <div>
+      <div class="acara"><div class="jam">14:00 WIB</div><p>Penanggung Jawab Vihara</p></div>
+      <div class="acara"><div class="jam">18:00 WIB</div><p>10 Kelompok Cabang dan Tan Zhu Jiang Shi</p>
+        <!-- <p class="makan">Dilanjutkan makan malam bersama.</p></div> -->
+         </div>
+    </div>
+  </div>
+  <div class="hari fade">
+    <div class="tg">10<small>Minggu</small></div>
+    <div><div class="acara"><div class="jam">08.30 WIB – selesai</div><p>Semuanya berkumpul bersama.</p></div></div>
+  </div>
+
+  <div class="tempat fade">
+    <h3>Vihara Yuan Cheng</h3>
+    <p>Jl. Katamaran Permai 8 No. 21<br>Pantai Indah Kapuk</p>
+    <div class="aksi">
+      <button class="btn" id="kalender">Simpan ke Kalender</button>
+      <!-- GANTI: link Google Maps bila perlu -->
+      <a class="tl" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=-6.1114177,106.7588159">Buka Google Maps</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ GALERI ============ -->
+<section id="galeri"><div class="wrap">
+  <h2 class="fade">Kenangan kita</h2>
+  <p class="intro fade">SKetuk foto untuk melihatnya lebih besar.</p>
+  <div class="gal" id="gal"></div>
+</div></section>
+<div id="lb" role="dialog" aria-label="Tampilan foto">
+  <button class="x" aria-label="Tutup">&times;</button>
+  <button class="p" aria-label="Sebelumnya">&#8249;</button>
+  <button class="n" aria-label="Berikutnya">&#8250;</button>
+  <img alt=""><p></p>
+</div>
+
+<!-- ============ RSVP ============ -->
+<section id="rsvp"><div class="wrap">
+  <h2 class="fade">Sampai jumpa di Meeting Tahunan ini</h2>
+  <p class="intro fade" style="color:#6a5546">Beri tahu kami apakah Anda dapat hadir, dan titipkan doa atau harapan untuk Meeting Tahunan ini.</p>
+  <form id="form" class="fade">
+    <div><label for="nama">Nama</label><input id="nama" required maxlength="60"></div>
+    <div><label for="vihara">Vihara</label><input id="vihara" required maxlength="60"></div>
+    <div><label for="hadir">Apakah Anda hadir?</label>
+      <select id="hadir"><option>Hadir</option><option>Tidak Hadir</option></select></div>
+    <div><label for="pesan">Pesan / harapan</label><textarea id="pesan" rows="3" maxlength="300"></textarea></div>
+    <button class="btn" type="submit">Kirim Konfirmasi</button>
+  </form>
+  <div class="ucapan"><h3>Ucapan dari saudara-saudara</h3><div id="daftar"></div></div>
+</div></section>
+
+<!-- ============ FOOTER ============ -->
+<footer><div class="wrap">
+  <h2 class="fade">Dana Sumbangan</h2>
+  <p class="fade">Sumbangan untuk menunjang jalannya Meeting Tahunan ini.</p>
+  <!-- GANTI: nomor rekening -->
+  <div class="amplop fade">
+    <div class="koin zh" aria-hidden="true"></div>
+    <p class="gdw zh">功德無量</p>
+    <p style="font-family:var(--serif);font-style:italic;color:#f0dcae">Gong De Wu Liang</p>
+    <p class="rek" id="rek">8015385568</p>
+    <p>Yay. Karunia Dharma Indonesia</p>
+    <button class="tl" id="salin">Salin No Rekening</button>
+  </div>
+</div></footer>
+
+<button id="musik" aria-label="Putar atau bisukan musik">&#9835;</button>
+<div id="toast"></div>
+<audio id="audio" loop src="Music/Background Music.mp3"></audio>
+
+<script>
+
+const JUMLAH = 115; 
+const CAPTION = { };
+const FOTO = Array.from({length:JUMLAH},(_,i)=>({
+  src:`Foto/foto (${i+1}).jpg`,
+  cap:CAPTION[i+1] || 'Kegiatan Vihara'
+}));
+
+const $=s=>document.querySelector(s);
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)};
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* Musik + buka undangan */
+const audio=$('#audio'),mb=$('#musik');
+$('#buka').onclick=()=>{
+  audio.play().catch(()=>{});mb.style.display='block';mb.textContent='♫';
+  $('#salam').scrollIntoView({behavior:'smooth'});
+};
+mb.onclick=()=>{audio.muted=!audio.muted;mb.textContent=audio.muted?'✕':'♫'};
+
+/* Galeri + lightbox */
+const gal=$('#gal'),miring=[-1.6,1.2,-.7,1.8,-1.1,.8];
+FOTO.forEach((f,i)=>{
+  const fg=document.createElement('figure');
+  fg.style.setProperty('--r',miring[i%6]+'deg');
+  fg.innerHTML=`<img loading="lazy" src="${f.src}" alt="${esc(f.cap)}">`;
+  fg.onclick=()=>buka(i);gal.appendChild(fg);
+});
+const lb=$('#lb');let cur=0;
+function buka(i){cur=(i+FOTO.length)%FOTO.length;lb.querySelector('img').src=FOTO[cur].src;lb.querySelector('p').textContent=FOTO[cur].cap;lb.classList.add('on')}
+lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
+lb.querySelector('.p').onclick=()=>buka(cur-1);
+lb.querySelector('.n').onclick=()=>buka(cur+1);
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;
+  if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')buka(cur-1);if(e.key==='ArrowRight')buka(cur+1)});
+
+/* Simpan ke kalender (.ics) */
+$('#kalender').onclick=()=>{
+  /* GANTI: waktu acara (format lokal WIB) */
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT',
+  'DTSTART;TZID=Asia/Jakarta:20270109T140000','DTEND;TZID=Asia/Jakarta:20270110T170000',
+  'SUMMARY:Meeting Tahunan Fa Yi Tian En Qun Ying',
+  'LOCATION:Vihara Yuan Cheng\\, Jl. Katamaran Permai 8 No. 21\\, Pantai Indah Kapuk',
+  'DESCRIPTION:Sabtu 14:00 Penanggung Jawab Vihara; 18:00 Kelompok Cabang dan Tan Zhu Jiang Shi + makan malam. Minggu 08.30 WIB - selesai.',
+  'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+  a.download='meeting-tahunan.ics';a.click();toast('Acara disimpan ke kalender');
+};
+
+/* RSVP + ucapan via Google Sheet
+   GANTI: tempel URL Web App dari Google Apps Script (berakhiran /exec).
+   Jika dikosongkan, ucapan hanya tersimpan di browser masing-masing (localStorage). */
+const SCRIPT_URL='';
+const KEY='ucapan-meeting-2027';
+const baca=()=>{try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}};
+function render(d){
+  $('#daftar').innerHTML=d.length?d.map(x=>`<div class="ucap"><strong>${esc(String(x.nama))}</strong><span class="status">${esc(String(x.hadir))}</span>
+  <small> · ${esc(String(x.vihara))}</small>${x.pesan?`<p>${esc(String(x.pesan))}</p>`:''}</div>`).join(''):'<p style="font-family:var(--serif);font-size:1.2rem">Belum ada ucapan. Jadilah yang pertama menyapa.</p>';
+}
+async function tampil(){
+  if(!SCRIPT_URL){render(baca());return}
+  try{const r=await fetch(SCRIPT_URL);render(await r.json())}
+  catch(e){render(baca())}
+}
+$('#form').onsubmit=async e=>{
+  e.preventDefault();
+  const f=e.target,btn=f.querySelector('button');
+  const x={nama:$('#nama').value.trim(),vihara:$('#vihara').value.trim(),hadir:$('#hadir').value,pesan:$('#pesan').value.trim()};
+  btn.disabled=true;btn.textContent='Mengirim...';
+  if(SCRIPT_URL){
+    try{await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(x)});
+      toast('Terima kasih, konfirmasi Anda tercatat');setTimeout(tampil,1500)}
+    catch(err){toast('Gagal mengirim, silakan coba lagi')}
+  }else{
+    const d=baca();d.unshift(x);
+    try{localStorage.setItem(KEY,JSON.stringify(d))}catch(err){}
+    render(d);toast('Terima kasih, konfirmasi Anda tercatat');
+  }
+  f.reset();btn.disabled=false;btn.textContent='Kirim Konfirmasi';
+};
+tampil();
+
+/* Salin rekening */
+$('#salin').onclick=()=>{
+  const n=$('#rek').textContent;
+  (navigator.clipboard?navigator.clipboard.writeText(n):Promise.reject()).then(()=>toast('Nomor rekening disalin')).catch(()=>{
+    const t=document.createElement('textarea');t.value=n;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();toast('Nomor rekening disalin')});
+};
+
+/* Fade-in saat scroll (Intersection Observer) */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
